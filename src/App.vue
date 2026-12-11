@@ -73,7 +73,7 @@ const appNav = [
           <h1 class="h3 fw-bold mb-0">Dashboard</h1>
           <div class="row g-4">
             <div class="col-lg-6">
-              <BoodooCard class="p-4 h-100">
+              <BoodooCard class="p-4">
                 <h2 class="h5 fw-semibold mb-3">API Quota</h2>
                 <div class="usage-meter">
                   <div class="usage-meter__header"><span>Requests</span><span>84%</span></div>
@@ -82,7 +82,7 @@ const appNav = [
               </BoodooCard>
             </div>
             <div class="col-lg-6">
-              <BoodooCard class="p-4 h-100">
+              <BoodooCard class="p-4">
                 <h2 class="h5 fw-semibold mb-2">MRR</h2>
                 <p class="h3 fw-bold mb-0">$24,850</p>
               </BoodooCard>
@@ -182,9 +182,9 @@ const appNav = [
     <main v-else-if="route === '/pricing'" class="container py-5 flex-grow-1">
       <h1 class="display-5 fw-bold text-center mb-5">Pricing</h1>
       <div class="row g-4">
-        <div class="col-md-4"><div class="pricing-card h-100"><div class="pricing-card__header"><h2 class="h5 fw-bold mb-1">Starter</h2></div><div class="pricing-card__price"><span>$0</span><span class="pricing-card__period">/month</span></div><BoodooButton variant="outline-primary" class="w-100" @click="navigate('/signup')">Get Started</BoodooButton></div></div>
-        <div class="col-md-4"><div class="pricing-card pricing-card--popular h-100"><span class="badge bg-primary pricing-card__badge">Popular</span><div class="pricing-card__header"><h2 class="h5 fw-bold mb-1">Pro</h2></div><div class="pricing-card__price"><span>$49</span><span class="pricing-card__period">/month</span></div><BoodooButton variant="primary" class="w-100" @click="navigate('/signup')">Upgrade to Pro</BoodooButton></div></div>
-        <div class="col-md-4"><div class="pricing-card h-100"><div class="pricing-card__header"><h2 class="h5 fw-bold mb-1">Enterprise</h2></div><div class="pricing-card__price"><span>$199</span><span class="pricing-card__period">/month</span></div><BoodooButton variant="outline-primary" class="w-100" @click="navigate('/signup')">Contact Sales</BoodooButton></div></div>
+        <div class="col-md-4"><div class="pricing-card"><div class="pricing-card__header"><h2 class="h5 fw-bold mb-1">Starter</h2></div><div class="pricing-card__price"><span>$0</span><span class="pricing-card__period">/month</span></div><BoodooButton variant="outline-primary" class="w-100" @click="navigate('/signup')">Get Started</BoodooButton></div></div>
+        <div class="col-md-4"><div class="pricing-card pricing-card--popular"><span class="badge bg-primary pricing-card__badge">Popular</span><div class="pricing-card__header"><h2 class="h5 fw-bold mb-1">Pro</h2></div><div class="pricing-card__price"><span>$49</span><span class="pricing-card__period">/month</span></div><BoodooButton variant="primary" class="w-100" @click="navigate('/signup')">Upgrade to Pro</BoodooButton></div></div>
+        <div class="col-md-4"><div class="pricing-card"><div class="pricing-card__header"><h2 class="h5 fw-bold mb-1">Enterprise</h2></div><div class="pricing-card__price"><span>$199</span><span class="pricing-card__period">/month</span></div><BoodooButton variant="outline-primary" class="w-100" @click="navigate('/signup')">Contact Sales</BoodooButton></div></div>
       </div>
     </main>
 
