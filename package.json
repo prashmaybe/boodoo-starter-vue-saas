@@ -1,0 +1,24 @@
+{
+  "name": "boodoo-starter-vue-saas",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Official Vue 3 + TypeScript + Vite starter for Boodoo Framework",
+  "scripts": {
+    "dev": "vite",
+    "build": "vue-tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "vue-tsc --noEmit"
+  },
+  "dependencies": {
+    "boodoo": "file:../budu",
+    "vue": "^3.5.13"
+  },
+  "devDependencies": {
+    "@vitejs/plugin-vue": "^5.2.1",
+    "typescript": "^5.6.3",
+    "vite": "^5.4.11",
+    "vue-tsc": "^2.1.10"
+  },
+  "license": "MIT"
+}
